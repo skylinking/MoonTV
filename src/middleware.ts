@@ -125,6 +125,7 @@ function shouldSkipAuth(pathname: string): boolean {
     '/icons/',
     '/logo.png',
     '/screenshot.png',
+    '/adult_live.m3u',
   ];
 
   return skipPaths.some((path) => pathname.startsWith(path));
