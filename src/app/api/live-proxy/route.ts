@@ -26,7 +26,7 @@ function proxyUrl(absolute: string): string {
 
 // 把播放列表里的分片/子清单/密钥地址重写为代理地址。
 // 相对地址先按目标 URL 解析；白名单外地址原样保留。
-export function rewritePlaylist(text: string, target: URL): string {
+function rewritePlaylist(text: string, target: URL): string {
   return text
     .split(/\r?\n/)
     .map((line) => {
