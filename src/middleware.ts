@@ -125,7 +125,7 @@ function shouldSkipAuth(pathname: string): boolean {
     '/icons/',
     '/logo.png',
     '/screenshot.png',
-    '/adult_live.m3u',    '/FRQ_TV_v154.apk',
+    '/adult_live.m3u', '/api/live-proxy',    '/FRQ_TV_v154.apk',
   ];
 
   return skipPaths.some((path) => pathname.startsWith(path));
